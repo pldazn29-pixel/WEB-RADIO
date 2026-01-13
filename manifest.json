@@ -1,0 +1,49 @@
+{
+  "name": "Mega Brasil Sul Top",
+  "short_name": "Mega Brasil",
+  "description": "A melhor rádio online da região - Ouça 24 horas por dia",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#FF6B35",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><defs><linearGradient id='grad' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' style='stop-color:#FF6B35;stop-opacity:1' /><stop offset='100%' style='stop-color:#1B6CA8;stop-opacity:1' /></linearGradient></defs><rect width='192' height='192' fill='url(%23grad)'/><text x='50%' y='110' font-size='120' fill='white' text-anchor='middle' font-family='Arial' font-weight='bold'>🎙️</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><defs><linearGradient id='grad' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' style='stop-color:#FF6B35;stop-opacity:1' /><stop offset='100%' style='stop-color:#1B6CA8;stop-opacity:1' /></linearGradient></defs><rect width='512' height='512' fill='url(%23grad)' rx='100'/><text x='50%' y='340' font-size='320' fill='white' text-anchor='middle' font-family='Arial' font-weight='bold'>🎙️</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": ["music", "entertainment"],
+  "shortcuts": [
+    {
+      "name": "Play",
+      "short_name": "Play",
+      "description": "Clique para ouvir",
+      "url": "./index.html#player",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><text x='48' y='68' font-size='60' fill='white' text-anchor='middle'>▶️</text></svg>",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 720'><rect width='540' height='720' fill='%230a0e27'/><text x='270' y='200' font-size='60' fill='%23FF6B35' text-anchor='middle' font-family='Arial' font-weight='bold'>MEGA BRASIL SUL TOP</text><text x='270' y='400' font-size='80' fill='white' text-anchor='middle'>🎙️</text></svg>",
+      "sizes": "540x720",
+      "type": "image/svg+xml",
+      "form_factor": "narrow"
+    }
+  ],
+  "prefer_related_applications": false
+}

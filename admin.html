@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Admin - Mega Brasil Sul Top</title>
+    <link rel="stylesheet" href="admin-style.css">
+</head>
+<body>
+    <div class="admin-container">
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>🎙️ ADMIN</h2>
+                <p>Mega Brasil Sul Top</p>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active" data-section="mensagens">
+                    <span>💬 Mensagens</span>
+                    <span class="badge" id="messageBadge">0</span>
+                </a>
+                <a href="#" class="nav-item" data-section="configuracoes">
+                    <span>⚙️ Configurações</span>
+                </a>
+                <a href="index.html" class="nav-item">
+                    <span>🔙 Voltar ao Site</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <button id="logoutBtn" class="logout-btn">🚪 Sair</button>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            <!-- SEÇÃO DE MENSAGENS -->
+            <section id="mensagens-section" class="content-section active">
+                <div class="section-header">
+                    <h2>💬 Mensagens dos Ouvintes</h2>
+                    <div class="header-actions">
+                        <button id="refreshBtn" class="btn-icon">🔄</button>
+                        <button id="clearBtn" class="btn-icon">🗑️</button>
+                    </div>
+                </div>
+
+                <div class="chat-container">
+                    <div class="messages-list" id="messagesList">
+                        <div class="empty-state">
+                            <p>📭 Nenhuma mensagem no momento</p>
+                        </div>
+                    </div>
+
+                    <div class="reply-section">
+                        <div class="selected-info" id="selectedInfo" style="display: none;">
+                            <strong>Respondendo para:</strong>
+                            <span id="replyingTo"></span>
+                            <button id="cancelReplyBtn" class="btn-small">✕</button>
+                        </div>
+                        
+                        <div class="reply-input-area">
+                            <textarea id="replyText" placeholder="Digite sua resposta aqui..." class="reply-textarea"></textarea>
+                            <div class="reply-buttons">
+                                <button id="sendReplyBtn" class="btn-primary">Enviar Resposta</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SEÇÃO DE CONFIGURAÇÕES -->
+            <section id="configuracoes-section" class="content-section">
+                <div class="section-header">
+                    <h2>⚙️ Configurações</h2>
+                </div>
+
+                <div class="settings-grid">
+                    <div class="settings-card">
+                        <h3>📧 Email de Contato</h3>
+                        <input type="email" id="emailConfig" placeholder="seu-email@megabrasiltop.com.br" class="input-field">
+                        <button class="btn-primary" id="saveEmailBtn">Salvar</button>
+                    </div>
+
+                    <div class="settings-card">
+                        <h3>📱 Telefone</h3>
+                        <input type="tel" id="phoneConfig" placeholder="(XX) 99999-9999" class="input-field">
+                        <button class="btn-primary" id="savePhoneBtn">Salvar</button>
+                    </div>
+
+                    <div class="settings-card">
+                        <h3>🎙️ Status da Transmissão</h3>
+                        <select id="statusConfig" class="input-field">
+                            <option value="online">🟢 Online</option>
+                            <option value="offline">🔴 Offline</option>
+                            <option value="maintenance">🟡 Manutenção</option>
+                        </select>
+                        <button class="btn-primary" id="saveStatusBtn">Salvar</button>
+                    </div>
+
+                    <div class="settings-card">
+                        <h3>🗑️ Limpar Histórico</h3>
+                        <p style="color: #666; margin: 10px 0;">Remove todas as mensagens e dados armazenados</p>
+                        <button class="btn-danger" id="clearAllBtn">Limpar Tudo</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- LOGIN MODAL -->
+    <div id="loginModal" class="modal active">
+        <div class="modal-content">
+            <h2>🔐 Painel Administrativo</h2>
+            <p>Digite a senha para acessar</p>
+            
+            <div class="form-group">
+                <input type="password" id="passwordInput" placeholder="Senha" class="input-field">
+                <button id="loginBtn" class="btn-primary">Entrar</button>
+            </div>
+            
+            <p class="login-hint">Senha padrão: <strong>admin123</strong></p>
+        </div>
+    </div>
+
+    <script src="admin-script.js"></script>
+</body>
+</html>
